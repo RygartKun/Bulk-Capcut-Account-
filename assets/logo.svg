@@ -1,0 +1,37 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BROM4KER - CapCut Account Creator">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00D4AA"/>
+      <stop offset="0.5" stop-color="#0092F8"/>
+      <stop offset="1" stop-color="#CC3AFF"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="24" y1="34" x2="136" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="1" stop-color="#10263b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer rounded badge -->
+  <rect x="4" y="4" width="152" height="152" rx="34" fill="url(#brand)"/>
+  <rect x="9" y="9" width="142" height="142" rx="29" fill="#0a1622"/>
+
+  <!-- terminal window -->
+  <rect x="26" y="34" width="108" height="80" rx="12" fill="url(#screen)" stroke="url(#brand)" stroke-width="2.5"/>
+
+  <!-- title bar dots -->
+  <circle cx="40" cy="48" r="3.4" fill="#00D4AA"/>
+  <circle cx="52" cy="48" r="3.4" fill="#0092F8"/>
+  <circle cx="64" cy="48" r="3.4" fill="#CC3AFF"/>
+  <line x1="26" y1="59" x2="134" y2="59" stroke="#1d3650" stroke-width="2"/>
+
+  <!-- prompt arrow + command line -->
+  <path d="M40 74 L48 81 L40 88" stroke="#00D4AA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="56" y="77" width="42" height="6" rx="3" fill="#2b4a6b"/>
+
+  <!-- play / video button (CapCut) inside chat bubble -->
+  <path d="M70 95 h40 a8 8 0 0 1 8 8 v10 a8 8 0 0 1 -8 8 h-26 l-10 9 v-9 h-4 a8 8 0 0 1 -8 -8 v-10 a8 8 0 0 1 8 -8 z" fill="url(#brand)"/>
+  <path d="M85 103 L85 117 L98 110 Z" fill="#0a1622"/>
+
+  <!-- brand mark -->
+  <text x="80" y="140" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="url(#brand)">BROM4KER</text>
+</svg>

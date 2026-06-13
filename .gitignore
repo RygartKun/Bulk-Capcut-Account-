@@ -1,0 +1,5 @@
+node_modules/
+data/accounts.json
+data/result.txt
+data/email-db.json
+capcut.har

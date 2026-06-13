@@ -1,0 +1,24 @@
+{
+  "password": "@Brom4ker88",
+  "batchSize": 5,
+  "otp": {
+    "timeout": 90000,
+    "pollInterval": 4000
+  },
+  "account": {
+    "apiUrl": "https://mail.gopretstudio.com",
+    "apiKey": "GOMAIL-FqcmbaAGbPnwHIxKElNq"
+  },
+  "capcut": {
+    "aid": "348188",
+    "sdkVersion": "2.1.10-tiktok",
+    "language": "en",
+    "region": "ID",
+    "loginDomain": "https://login-row.www.capcut.com"
+  },
+  "paths": {
+    "accounts": "./data/accounts.json",
+    "result": "./data/result.txt",
+    "emailDb": "./data/email-db.json"
+  }
+}
